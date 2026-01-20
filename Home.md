@@ -7,9 +7,7 @@ Are a subset of [expert practitioners](https://oss-wishlist.com/practitioners) i
 
 # Links
 
-## [Open Source Practitioner Meetups](https://luma.com/oss-wishlist?k=c)
-
-* Open Source Practitioner Calls: Open Source Practitioner Get-together (all are invited) - a time to connect outside of product and corporate spaces; to talk honestly and openly about challenges, experiences,hopes, ideas in the shifting landscape of open source and open source AI. 
+* [Open Source Practitioner Meetups](https://luma.com/oss-wishlist?k=c): Open Source Practitioner Get-together (all are invited) - a time to connect outside of product and corporate spaces; to talk honestly and openly about challenges, experiences,hopes, ideas in the shifting landscape of open source and open source AI. 
 
 ## Kindred spirit projects and communities
 
